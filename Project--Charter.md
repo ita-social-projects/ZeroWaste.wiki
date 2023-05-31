@@ -10,7 +10,7 @@ Zero Waste Lviv (ZWL) works on the implementation of waste reduction principles 
 IT Academy Mentor - Oleh Ivaniuk  
 IT Academy Mentor - Ihor Kohut  
 Technical Expert - Ivan Marynych  
-Business Analyst - Yaryna Andriivska  
+Business Analyst - Oleh Nakonechnyi
 Designer - Kate Hutenieva
 
 **Client**   
