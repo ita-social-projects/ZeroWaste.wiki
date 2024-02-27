@@ -41,15 +41,11 @@ Selected milestone
 Linked pull requests or bugs
 
 Nice to have: priority
-
-
+![image](https://github.com/ita-social-projects/ZeroWaste/assets/11995699/fb848b55-3440-4698-8dcb-dae1e2f4cae6)
 
 ## Pull Requests
 
 Pull requests should be linked to the issue (user story or bug). 
-
-
-
 
 ## Clarifications
 Issue with label “Clarifications” should have assignee. 
