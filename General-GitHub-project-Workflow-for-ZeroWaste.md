@@ -63,3 +63,43 @@ In the User Story template, there is a Tasks subsection, so you can split the st
 <p align="center">
 <img width="541" alt="image" src="https://github.com/ita-social-projects/ZeroWaste/assets/64698588/ab8ed6f3-70e8-493f-9617-e09e51ed0904">
 </p>
+
+# Creating an Issue by QC
+QC has to create a new issue from Milestone. More about Milestones please find [here](https://github.com/ita-social-projects/ZeroWaste/wiki/Issue-structure)
+
+**Step 1**. Choose appropriate Milestone from the list of Milestones
+
+![image](https://github.com/ita-social-projects/ZeroWaste/assets/145603083/a542ae52-6025-4916-98f1-5cd6476b7a1f)
+
+**Step 2**. Click ‘New Issue’ button
+
+![image](https://github.com/ita-social-projects/ZeroWaste/assets/145603083/2463a006-fa1f-45b8-b509-587a60207d42)
+
+**Step 3**. Choose ‘Bug report’ -> ‘Get started’ button
+
+![image](https://github.com/ita-social-projects/ZeroWaste/assets/145603083/abdcde19-73cb-4eff-b5b2-1ac9793f2bd8)
+
+**Step 4**. QC creates new issue without adding it directly to the Project Board and without assignee. Developer can assign themselves to the Issue from the “Backlog”, move it to the “In Progress” and start working on it. 
+All the necessary information should be filled in the Bug report:
+
+![image](https://github.com/ita-social-projects/ZeroWaste/assets/145603083/46f3e3e8-734e-4ffd-925c-7b35d30784ea)
+
+![image](https://github.com/ita-social-projects/ZeroWaste/assets/145603083/c46836d1-b075-4e7e-9b9e-0a022b3246f6)
+
+**Step 5**. Paste any additional information (video or photo) in order to describe current issue in more detail
+
+![image](https://github.com/ita-social-projects/ZeroWaste/assets/145603083/eb740afc-3ff3-44ad-8ec4-1fdfc9a1b829)
+
+**Step 6**. Click ‘Submit new issue’ button
+
+![image](https://github.com/ita-social-projects/ZeroWaste/assets/145603083/02e36a81-80d4-452a-99b9-02f326354da8)
+
+Please see an example
+
+![image](https://github.com/ita-social-projects/ZeroWaste/assets/145603083/f8f13095-465d-4a6d-9ab3-fcd026941c1a)
+
+In case there are any issues that are related to newly created issue please note this information in the comment and link it to any relevant issue:
+****
+![image](https://github.com/ita-social-projects/ZeroWaste/assets/145603083/7624f589-9ff1-4f80-a322-beb32ed1def7)
+
+
