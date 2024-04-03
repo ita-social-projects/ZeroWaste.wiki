@@ -28,7 +28,9 @@
 <img width="687" alt="image" src="https://github.com/ita-social-projects/ZeroWaste/assets/64698588/d352681a-423b-47be-8ee3-32b8c4d1b431">
 </p>
 
-8. After a successful merge, the linked User Story (Dev Task) must be moved from "Ready for Review" to "Ready for QA". If the quality control team (QC) detects any insufficiency in the bug fix or new functionality to meet the requirements, the QC and developer must work together to resolve the differences.
+8. After a successful merge, the linked User Story (Dev Task) must be moved from "Ready for Review" to "Ready for QA". If the quality control team (QC) detects any insufficiency in the bug fix or new functionality to meet the requirements, the QC and developer must work together to resolve the differences.In order to do this, QC team member assings 'Rejected by QC' label to the issue and leaves comment what`s wrong in it. After that  labeled issue must be moved from "Ready to QA" to "Rejected" on the Project board. Developer move rejected issue to "In Progress" and start resolving problem. Steps 4-7 are repeated and issue return to "Ready for QA" for confirmation testing by QC team and validation.
+
+9. User Story (Dev Task, Bug Report) which has passed the test execution and has closed like compleated by QC team member moves to "Ready to Deploy" automatically.
 
 # Creating an Issue
 * QC or Developer can create a new issue from Milestone. [More about the issue structure](https://github.com/ita-social-projects/ZeroWaste/wiki/Issue-structure)
