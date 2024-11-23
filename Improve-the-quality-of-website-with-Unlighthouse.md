@@ -26,7 +26,7 @@ To improve reports` analyse put data into one .csv-file.
 2. Add file *“reports_to_csv.rb”* into root folder.
 3. In terminal move to root folder.
 4. Type `ruby reports_to_csv.rb` and press *Enter*.
-5. New fil *"unlighthouse_data_extanded_#.csv"* will be created.
+5. New file *"unlighthouse_data_extanded_#.csv"* will be created.
 6. Import .csv into Google Excel and perform analyse.
 
 e.g.
