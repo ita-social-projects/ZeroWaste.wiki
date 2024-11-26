@@ -8,7 +8,7 @@ It helps to improve the quality of web pages.
 ### Step 1. Run the command
 Run the command below in your terminal. It will scan your site and generate a report.
 
-```npx unlighthouse –site <site> --disable-dynamic-sampling --output-path <path>```
+```npx unlighthouse --site <site> --disable-dynamic-sampling --output-path <path>```
 
 to see more options type:
 
